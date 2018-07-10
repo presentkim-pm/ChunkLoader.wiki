@@ -1,2 +1,0 @@
-# <img src="https://github.com/PresentKim/ChunkLoader-PMMP/blob/master/assets/icon/index.svg" height="50" width="50"> ChunkLoader  
-# [![avater](https://avatars3.githubusercontent.com/u/13284800?s=40&v=4)](https://github.com/PresentKim) PresentKim  
