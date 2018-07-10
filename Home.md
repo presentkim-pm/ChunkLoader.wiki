@@ -1,4 +1,4 @@
-# <img src="https://github.com/PresentKim/ChunkLoader-PMMP/blob/master/assets/icon/index.svg" height="50" width="50"> ChunkLoader  
+# <img src="../blob/master/assets/icon/index.svg" height="50" width="50"> ChunkLoader  
 __A plugin for [PMMP](https://pmmp.io) :: Load the chunk you want all the time!__  
   
 [![license](https://img.shields.io/github/license/PresentKim/ChunkLoader-PMMP.svg?label=License)](../blob/master/LICENSE)
